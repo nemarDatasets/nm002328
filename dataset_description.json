@@ -1,0 +1,25 @@
+{
+  "Name": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
+  "BIDSVersion": "1.9.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Assadi, Mitra",
+    "Koiler, Reza",
+    "Ally, Ryan",
+    "Fischer, Richard",
+    "Scott, Rodney"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.16970320",
+      "DOI": "10.5281/zenodo.16970320",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ],
+  "DatasetDOI": "https://doi.org/10.5281/zenodo.16970320"
+}

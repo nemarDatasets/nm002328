@@ -1,0 +1,23 @@
+onset	duration	trial_type	value	sample
+0.015625	0.0	Analyzer info - Persyst	1	4
+0.15234375	0.0	Video Recording ON	7	39
+0.21484375	0.0	Recording Analyzer - XLEvent / ECG	5	55
+0.21484375	0.0	Recording Analyzer - DSA	3	55
+0.21484375	0.0	Recording Analyzer - Persyst	4	55
+0.21484375	0.0	Recording Analyzer - XLSpike	6	55
+137.75390625	0.0	check o2	9	35265
+168.69140625	0.0	Gain/Filter Change	2	43185
+247.46484375	0.0	watch video 	16	63351
+310.1484375	0.0	stop video	14	79398
+435.51171875	0.0	start stim 	11	111491
+442.80078125	0.0	XLEvent	8	113357
+634.71484375	0.0	stop stim 	13	162487
+647.4140625	0.0	start stim	10	165738
+842.21875	0.0	stop stim 	13	215608
+872.23046875	0.0	start stim 	11	223291
+1048.8046875	0.0	XLEvent	8	268494
+1063.96875	0.0	stop stim	12	272376
+1084.91796875	0.0	start stim	10	277739
+1274.21484375	0.0	stop stim 	13	326199
+1392.5234375	0.0	watch video 	16	356486
+1453.9296875	0.0	stop video 	15	372206

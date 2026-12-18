@@ -1,0 +1,30 @@
+onset	duration	trial_type	value	sample
+0.19140625	0.0	Recording Analyzer - DSA	7	49
+0.19140625	0.0	Recording Analyzer - Persyst	8	49
+0.19140625	0.0	Recording Analyzer - XLSpike	10	49
+0.19140625	0.0	Recording Analyzer - XLEvent / ECG	9	49
+4.2890625	0.0	Video Recording ON	12	1098
+15.33203125	0.0	Gain/Filter Change	3	3925
+22.08984375	0.0	Montage:Channel Test Referential	5	5655
+83.4765625	0.0	Montage:BIO CAL [01]	4	21370
+87.58203125	0.0	Montage:RESEARCH ES	6	22421
+87.66015625	0.0	Analyzer Montage Changed - DSA	1	22441
+103.453125	0.0	touch head 	22	26484
+125.7578125	0.0	look at video 	15	32194
+183.33984375	0.0	TWITCH	11	46935
+217.09765625	0.0	stop video 	21	55577
+305.61328125	0.0	start stim 	18	78237
+424.796875	0.0	XLEvent	13	108748
+428.859375	0.0	give pt gauze for mouth to bite down on	14	109788
+498.54296875	0.0	stop stim	19	127627
+523.99609375	0.0	start stim 	18	134143
+660.796875	0.0	XLEvent	13	169164
+724.74609375	0.0	stop stim 	20	185535
+735.76171875	0.0	start stim 	18	188355
+821.796875	0.0	XLEvent	13	210380
+935.0703125	0.0	stop stim 	20	239378
+960.87890625	0.0	start stim	17	245985
+1151.55859375	0.0	stop stim 	20	294799
+1272.06640625	0.0	watch video 	23	325649
+1372.4140625	0.0	Custom...	2	351338
+1514.51953125	0.0	sneeze 	16	387717
