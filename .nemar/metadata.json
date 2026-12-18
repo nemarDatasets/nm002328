@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Assadi, Mitra": {},
+    "Koiler, Reza": {},
+    "Ally, Ryan": {},
+    "Fischer, Richard": {},
+    "Scott, Rodney": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.16970320",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm002328",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm002328",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "947 MB (26 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains neurophysiological recordings examining the effects of intermittent theta burst stimulation (iTBS) applied to the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL) on oscillatory patterns in autism spectrum disorder (ASD). It comprises 12 recordings totaling approximately 5.4 hours, converted to BIDS format from a Zenodo deposit.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "intermittent theta burst stimulation"
+    },
+    {
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+    },
+    {
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
+    },
+    {
+      "term": "neural oscillations"
+    },
+    {
+      "term": "inferior frontal gyrus"
+    },
+    {
+      "term": "inferior parietal lobule"
+    }
+  ],
+  "source_hash": "9bb0fd0e44d01ff514115901b473bec8f51283bcc1182200238c50e5a4352d29"
+}
