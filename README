@@ -46,3 +46,7 @@ Converted to BIDS from 12 participants (`sub-01` through `sub-12`), with 0 sessi
         ├── sub-XX_task-task_events.json
         └── sub-XX_task-task_events.tsv
 ```
+
+## De-identification
+
+- Acquisition timestamps (`acq_time`) in `*_scans.tsv` are set to `n/a`.

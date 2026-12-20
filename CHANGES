@@ -1,3 +1,6 @@
+1.0.2	2026-12-20
+  - Set acq_time to n/a across 12 *_scans.tsv files for de-identification.
+
 1.0.1	2026-12-20
   - Documented the verified Christiana Care Hospital IRB approval (protocol 44058, 15 August 2024; doi:10.3390/brainsci16020192), installed the official CC-BY-4.0 LICENSE, and recorded the verified 50-channel/256 Hz EEG specifications and directory layout.
 1.0.0	2026-12-17
