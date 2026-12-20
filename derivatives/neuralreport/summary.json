@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-17T00:32:02+00:00",
-  "dataset_id": "10.5281_zenodo.16970319",
+  "dataset_id": "10.5281_zenodo.16970320",
   "dataset_title": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",

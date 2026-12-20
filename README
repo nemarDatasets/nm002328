@@ -1,7 +1,48 @@
 # iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD
 
-Converted to BIDS (12 recordings, 5.3861 h).
+## Dataset summary
+
+Converted to BIDS from 12 participants (`sub-01` through `sub-12`), with 0 sessions and 12 `task-task` EEG recordings totaling 5.3861 hours. Each recording has 50 channels sampled at 256 Hz.
 
 - Source: https://doi.org/10.5281/zenodo.16970320
 - License: CC-BY-4.0
-- Ethics: Ethics approval statement was not provided in the upstream record.
+- Ethics: The study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of the Christiana Care Hospital in Delaware on 15 August 2024, IRB protocol number 44058. Informed consent was obtained from all subjects and parents involved in the study. See doi:10.3390/brainsci16020192 and PMC12938565.
+
+## Directory layout
+
+```text
+.
+├── .bidsignore
+├── .nemar/metadata.json
+├── CHANGES
+├── LICENSE
+├── README
+├── dataset_description.json
+├── participants.json
+├── participants.tsv
+├── derivatives/neuralreport/
+│   ├── README.md
+│   ├── dataset_description.json
+│   ├── report.html
+│   └── summary.json
+├── sub-01/
+├── sub-02/
+├── sub-03/
+├── sub-04/
+├── sub-05/
+├── sub-06/
+├── sub-07/
+├── sub-08/
+├── sub-09/
+├── sub-10/
+├── sub-11/
+└── sub-12/
+    ├── sub-XX_scans.tsv
+    └── eeg/
+        ├── sub-XX_task-task_channels.tsv
+        ├── sub-XX_task-task_eeg.eeg
+        ├── sub-XX_task-task_eeg.json
+        ├── sub-XX_task-task_eeg.vhdr
+        ├── sub-XX_task-task_events.json
+        └── sub-XX_task-task_events.tsv
+```
