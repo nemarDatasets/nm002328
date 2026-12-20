@@ -1,62 +1,47 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
+  "description": "EEG dataset from 12 participants with autism spectrum disorder (ASD) examining the effect of intermittent theta burst stimulation (iTBS) applied to the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL) on oscillatory activity. Recordings comprise 50-channel EEG sampled at 256 Hz, totaling approximately 5.4 hours, organized in BIDS format.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Assadi, Mitra": {},
-    "Koiler, Reza": {},
-    "Ally, Ryan": {},
+    "Assadi, Mitra": {
+      "orcid": "0009-0005-7794-8742",
+      "affiliations": [
+        {
+          "name": "Neuroscience Department, Thomas Jefferson University, 901 Walnut St., Suite 400, Philadelphia, PA 19107, USA"
+        }
+      ]
+    },
+    "Koiler, Reza": {
+      "orcid": "0000-0002-3823-6348",
+      "affiliations": [
+        {
+          "name": "Neuromechanix, Newark, DE 19713, USA"
+        }
+      ]
+    },
+    "Ally, Ryan": {
+      "orcid": "0009-0006-8739-0487",
+      "affiliations": [
+        {
+          "name": "Department of Psychiatry, Christiana Care Hospital, Wilmington, DE 19718, USA"
+        }
+      ]
+    },
     "Fischer, Richard": {},
     "Scott, Rodney": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.16970320",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm002328",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm002328",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "947 MB (26 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "This dataset contains neurophysiological recordings examining the effects of intermittent theta burst stimulation (iTBS) applied to the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL) on oscillatory patterns in autism spectrum disorder (ASD). It comprises 12 recordings totaling approximately 5.4 hours, converted to BIDS format from a Zenodo deposit.",
   "keywords": [
     {
       "term": "EEG"
     },
     {
-      "term": "intermittent theta burst stimulation"
+      "term": "autism spectrum disorder"
     },
     {
-      "term": "Autism Spectrum Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+      "term": "intermittent theta burst stimulation"
     },
     {
       "term": "Transcranial Magnetic Stimulation",
@@ -73,5 +58,45 @@
       "term": "inferior parietal lobule"
     }
   ],
-  "source_hash": "9bb0fd0e44d01ff514115901b473bec8f51283bcc1182200238c50e5a4352d29"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.16970320",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm002328",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm002328",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/brainsci16020192",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "947 MB (26 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "methods_description": "EEG was recorded with 50 channels at 256 Hz from 12 participants in a single task, in the context of iTBS stimulation of bilateral IFG/IPL. The study was approved by the Christiana Care Hospital IRB (protocol 44058), and informed consent was obtained from all participants and parents.",
+  "source_hash": "fe34d0565cf5164662f95fb28e81bdf257c98f72706e7a1a256af64829b72cf1"
 }
