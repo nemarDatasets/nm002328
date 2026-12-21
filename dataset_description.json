@@ -1,28 +1,28 @@
 {
-    "Name": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
-    "BIDSVersion": "1.9.0",
-    "Version": "1.0.3",
-    "DatasetType": "raw",
-    "License": "CC-BY-4.0",
-    "Authors": [
-        "Assadi, Mitra",
-        "Koiler, Reza",
-        "Ally, Ryan",
-        "Fischer, Richard",
-        "Scott, Rodney"
-    ],
-    "SourceDatasets": [
-        {
-            "URL": "https://doi.org/10.5281/zenodo.16970320",
-            "DOI": "10.5281/zenodo.16970320",
-            "Version": "1"
-        }
-    ],
-    "EthicsApprovals": [
-        "The study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of the Christiana Care Hospital in Delaware on 15 August 2024, IRB protocol number 44058. Informed consent was obtained from all subjects and parents involved in the study."
-    ],
-    "ReferencesAndLinks": [
-        "https://doi.org/10.3390/brainsci16020192",
-        "https://doi.org/10.5281/zenodo.16970320"
-    ]
+  "Name": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
+  "BIDSVersion": "1.9.0",
+  "Version": "1.0.4",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Assadi, Mitra",
+    "Koiler, Reza",
+    "Ally, Ryan",
+    "Fischer, Richard",
+    "Scott, Rodney"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.16970320",
+      "DOI": "10.5281/zenodo.16970320",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "The study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of the Christiana Care Hospital in Delaware on 15 August 2024, IRB protocol number 44058. Informed consent was obtained from all subjects and parents involved in the study."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3390/brainsci16020192",
+    "https://doi.org/10.5281/zenodo.16970320"
+  ]
 }

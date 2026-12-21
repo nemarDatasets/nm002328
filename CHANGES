@@ -1,3 +1,6 @@
+1.0.4	2026-12-21
+  - Removed internal SLURM fields from derivatives/neuralreport/summary.json.
+
 1.0.3	2026-12-21
   - Normalized event value codes across all 12 *_events.tsv files (deterministic 1..58 mapping across the 58 distinct EDF+ annotation trial_type labels) and documented Levels in *_events.json.
 
