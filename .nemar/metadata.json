@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
-  "description": "This dataset contains EEG recordings from 12 participants with autism spectrum disorder (ASD) collected in a study of intermittent theta burst stimulation (iTBS) applied to the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL). It examines how iTBS alters oscillatory patterns in ASD. Recordings were made with 50 channels at 256 Hz, totaling about 5.4 hours, and are organized in BIDS format.",
+  "description": "EEG recordings from 12 participants with autism spectrum disorder (ASD), collected to examine how intermittent theta burst stimulation (iTBS) of the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL) alters oscillatory activity. Data comprise 50-channel EEG sampled at 256 Hz, totaling about 5.4 hours, and are organized in BIDS format.",
   "methods_description": "Task EEG was recorded from 12 participants with 50 channels at a 256 Hz sampling rate in the context of iTBS stimulation of bilateral IFG/IPL. The study was approved by the Christiana Care Hospital IRB, and informed consent was obtained from all subjects and parents.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -100,5 +100,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "87136adfe30d6a8f9fbddf73838a26d51d626e07b2a5703a4b5080d21bd6b34f"
+  "source_hash": "e6d75d0bfcb71cd8217e0363e4c46c7d30ae028d9bcd1ef21cacda496d860f7d"
 }
