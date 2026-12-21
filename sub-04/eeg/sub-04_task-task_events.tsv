@@ -1,27 +1,27 @@
 onset	duration	trial_type	value	sample
 0.0	0.0	Analyzer info - Persyst	2	0
-0.19921875	0.0	Recording Analyzer - DSA	11	51
-0.19921875	0.0	Recording Analyzer - Persyst	12	51
-0.19921875	0.0	Recording Analyzer - XLSpike	14	51
-0.19921875	0.0	Recording Analyzer - XLEvent / ECG	13	51
-0.2421875	0.0	Video Recording ON	15	62
-20.6484375	0.0	Montage:Channel Test Referential	9	5286
-51.48046875	0.0	Gain/Filter Change	5	13179
+0.19921875	0.0	Recording Analyzer - DSA	16	51
+0.19921875	0.0	Recording Analyzer - Persyst	17	51
+0.19921875	0.0	Recording Analyzer - XLSpike	19	51
+0.19921875	0.0	Recording Analyzer - XLEvent / ECG	18	51
+0.2421875	0.0	Video Recording ON	21	62
+20.6484375	0.0	Montage:Channel Test Referential	11	5286
+51.48046875	0.0	Gain/Filter Change	6	13179
 52.2890625	0.0	Analyzer Montage Changed - DSA	1	13386
-52.4296875	0.0	Montage:RESEARCH ES	10	13422
-54.80078125	0.0	Montage:BIO CAL [01]	8	14029
+52.4296875	0.0	Montage:RESEARCH ES	12	13422
+54.80078125	0.0	Montage:BIO CAL [01]	10	14029
 55.0546875	0.0	Analyzer Montage Changed - DSA	1	14094
 58.03125	0.0	Analyzer Montage Changed - DSA	1	14856
-58.078125	0.0	Montage:RESEARCH ES	10	14868
-117.58203125	0.0	start video	19	30101
-147.484375	0.0	Gain/Filter Change	5	37756
-169.98046875	0.0	eo looking at video 	18	43515
-217.68359375	0.0	end of video	17	55727
-483.13671875	0.0	Headbox Disconnecting	6	123683
+58.078125	0.0	Montage:RESEARCH ES	12	14868
+117.58203125	0.0	start video	43	30101
+147.484375	0.0	Gain/Filter Change	6	37756
+169.98046875	0.0	eo looking at video 	32	43515
+217.68359375	0.0	end of video	30	55727
+483.13671875	0.0	Headbox Disconnecting	7	123683
 483.52734375	0.0	Breakout box disconnected.	3	123783
-999.12109375	0.0	Headbox Reconnected	7	255775
+999.12109375	0.0	Headbox Reconnected	8	255775
 999.12109375	0.0	Breakout box reconnected.	4	255775
-1013.8046875	0.0	stim	20	259534
-1046.63671875	0.0	XLEvent	16	267939
-1076.63671875	0.0	XLEvent	16	275619
-1096.63671875	0.0	XLEvent	16	280739
+1013.8046875	0.0	stim	45	259534
+1046.63671875	0.0	XLEvent	22	267939
+1076.63671875	0.0	XLEvent	22	275619
+1096.63671875	0.0	XLEvent	22	280739

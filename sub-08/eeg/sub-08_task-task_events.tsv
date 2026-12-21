@@ -1,25 +1,25 @@
 onset	duration	trial_type	value	sample
 0.015625	0.0	Analyzer info - Persyst	2	4
-0.21484375	0.0	Recording Analyzer - XLEvent / ECG	8	55
-0.21484375	0.0	Recording Analyzer - DSA	6	55
-0.21484375	0.0	Recording Analyzer - Persyst	7	55
-0.21484375	0.0	Recording Analyzer - XLSpike	9	55
-4.03515625	0.0	Video Recording ON	10	1033
+0.21484375	0.0	Recording Analyzer - XLEvent / ECG	18	55
+0.21484375	0.0	Recording Analyzer - DSA	16	55
+0.21484375	0.0	Recording Analyzer - Persyst	17	55
+0.21484375	0.0	Recording Analyzer - XLSpike	19	55
+4.03515625	0.0	Video Recording ON	21	1033
 10.484375	0.0	Analyzer Montage Changed - DSA	1	2684
-10.6015625	0.0	Montage:RESEARCH ES	4	2714
-134.3359375	0.0	watch video	19	34390
-227.76171875	0.0	stop video	17	58307
-228.5625	0.0	Persyst Spike	5	58512
-228.56640625	0.0	XLSpike	12	58513
-307.3515625	0.0	start stim	13	78682
-497.54296875	0.0	stop stim 	16	127371
-529.07421875	0.0	start stim	13	135443
-577.91796875	0.0	Gain/Filter Change	3	147947
-722.38671875	0.0	stop stim 	16	184931
-757.52734375	0.0	start stim 	14	193927
-974.421875	0.0	start stim 	14	249452
-1032.796875	0.0	XLEvent	11	264396
-1062.796875	0.0	XLEvent	11	272076
-1176.87890625	0.0	stop stim 	16	301281
-1302.26953125	0.0	start video	15	333381
-1399.76953125	0.0	stop video 	18	358341
+10.6015625	0.0	Montage:RESEARCH ES	12	2714
+134.3359375	0.0	watch video	57	34390
+227.76171875	0.0	stop video	50	58307
+228.5625	0.0	Persyst Spike	15	58512
+228.56640625	0.0	XLSpike	23	58513
+307.3515625	0.0	start stim	41	78682
+497.54296875	0.0	stop stim 	48	127371
+529.07421875	0.0	start stim	41	135443
+577.91796875	0.0	Gain/Filter Change	6	147947
+722.38671875	0.0	stop stim 	48	184931
+757.52734375	0.0	start stim 	42	193927
+974.421875	0.0	start stim 	42	249452
+1032.796875	0.0	XLEvent	22	264396
+1062.796875	0.0	XLEvent	22	272076
+1176.87890625	0.0	stop stim 	48	301281
+1302.26953125	0.0	start video	43	333381
+1399.76953125	0.0	stop video 	51	358341

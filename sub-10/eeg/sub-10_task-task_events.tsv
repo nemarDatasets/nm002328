@@ -1,25 +1,25 @@
 onset	duration	trial_type	value	sample
-0.16796875	0.0	Recording Analyzer - Persyst	6	43
-0.16796875	0.0	Recording Analyzer - XLSpike	8	43
-0.16796875	0.0	Recording Analyzer - XLEvent / ECG	7	43
-0.16796875	0.0	Recording Analyzer - DSA	5	43
-0.19921875	0.0	Video Recording ON	9	51
+0.16796875	0.0	Recording Analyzer - Persyst	17	43
+0.16796875	0.0	Recording Analyzer - XLSpike	19	43
+0.16796875	0.0	Recording Analyzer - XLEvent / ECG	18	43
+0.16796875	0.0	Recording Analyzer - DSA	16	43
+0.19921875	0.0	Video Recording ON	21	51
 24.6171875	0.0	Analyzer Montage Changed - DSA	1	6302
-24.6484375	0.0	Montage:RESEARCH ES	2	6310
-24.6484375	0.0	Montage:RESEARCH ES	2	6310
-44.453125	0.0	Montage:tms avg	3	11380
-88.90625	0.0	Montage:tms avg [02]	4	22760
-91.3125	0.0	Montage:tms avg [02]	4	23376
-126.52734375	0.0	watch video 	17	32391
-214.609375	0.0	stop video 	16	54940
-306.1640625	0.0	start stim	12	78378
-556.7890625	0.0	XLEvent	10	142538
-586.7890625	0.0	XLEvent	10	150218
-734.49609375	0.0	stop stim 	14	188031
-772.2421875	0.0	start stim 	13	197694
-964.0625	0.0	stop stim 	14	246800
-990.25	0.0	start stim 	13	253504
-1181.19921875	0.0	stop stim 	14	302387
-1233.3984375	0.0	XLSpike	11	315750
-1284.96484375	0.0	watch video 	17	328951
-1379.34375	0.0	stop vide 	15	353112
+24.6484375	0.0	Montage:RESEARCH ES	12	6310
+24.6484375	0.0	Montage:RESEARCH ES	12	6310
+44.453125	0.0	Montage:tms avg	13	11380
+88.90625	0.0	Montage:tms avg [02]	14	22760
+91.3125	0.0	Montage:tms avg [02]	14	23376
+126.52734375	0.0	watch video 	58	32391
+214.609375	0.0	stop video 	51	54940
+306.1640625	0.0	start stim	41	78378
+556.7890625	0.0	XLEvent	22	142538
+586.7890625	0.0	XLEvent	22	150218
+734.49609375	0.0	stop stim 	48	188031
+772.2421875	0.0	start stim 	42	197694
+964.0625	0.0	stop stim 	48	246800
+990.25	0.0	start stim 	42	253504
+1181.19921875	0.0	stop stim 	48	302387
+1233.3984375	0.0	XLSpike	23	315750
+1284.96484375	0.0	watch video 	58	328951
+1379.34375	0.0	stop vide 	49	353112
