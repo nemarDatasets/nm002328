@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
-  "description": "EEG recordings from 12 participants with autism spectrum disorder (ASD) investigating the effect of intermittent theta burst stimulation (iTBS) applied to the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL). The dataset examines how stimulation alters oscillatory activity, with 50-channel EEG sampled at 256 Hz totaling about 5.4 hours. Data are organized in BIDS format.",
-  "methods_description": "EEG was recorded with 50 channels at a 256 Hz sampling rate in 12 participants during a task, in the context of iTBS stimulation of the bilateral IFG/IPL. The study was approved by the Christiana Care Hospital IRB, and informed consent was obtained from all subjects and parents.",
+  "description": "This dataset contains EEG recordings from 12 participants with autism spectrum disorder (ASD) collected in a study of intermittent theta burst stimulation (iTBS) applied to the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL). It examines how iTBS alters oscillatory patterns in ASD. Recordings were made with 50 channels at 256 Hz, totaling about 5.4 hours, and are organized in BIDS format.",
+  "methods_description": "Task EEG was recorded from 12 participants with 50 channels at a 256 Hz sampling rate in the context of iTBS stimulation of bilateral IFG/IPL. The study was approved by the Christiana Care Hospital IRB, and informed consent was obtained from all subjects and parents.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -39,13 +39,17 @@
       "term": "EEG"
     },
     {
-      "term": "autism spectrum disorder"
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
       "term": "intermittent theta burst stimulation"
     },
     {
-      "term": "transcranial magnetic stimulation"
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
     },
     {
       "term": "neural oscillations"
@@ -96,5 +100,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "f2817306cb1217d95736c01c6000f3155ec0555847faef30b0dfc57e3764813c"
+  "source_hash": "87136adfe30d6a8f9fbddf73838a26d51d626e07b2a5703a4b5080d21bd6b34f"
 }
