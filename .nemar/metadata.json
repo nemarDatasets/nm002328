@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
-  "description": "EEG recordings from 12 participants with autism spectrum disorder (ASD), collected to examine how intermittent theta burst stimulation (iTBS) of the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL) alters oscillatory activity. Data comprise 50-channel EEG sampled at 256 Hz, totaling about 5.4 hours, and are organized in BIDS format.",
-  "methods_description": "Task EEG was recorded from 12 participants with 50 channels at a 256 Hz sampling rate in the context of iTBS stimulation of bilateral IFG/IPL. The study was approved by the Christiana Care Hospital IRB, and informed consent was obtained from all subjects and parents.",
+  "description": "EEG recordings from 12 participants with autism spectrum disorder (ASD) acquired during intermittent theta-burst stimulation (iTBS) targeting the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL). Data comprise continuous 50-channel EEG sampled at 256 Hz, totaling about 5.4 hours, with annotations for stimulation and video-viewing events. The dataset supports investigation of how iTBS alters oscillatory patterns in ASD.",
+  "methods_description": "Continuous 50-channel EEG was recorded at 256 Hz during an iTBS protocol over bilateral IFG/IPL. Original EDF+ annotations, including stimulation markers and video/eye-state cues, were preserved in the BIDS events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -44,21 +44,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
-      "term": "intermittent theta burst stimulation"
+      "term": "intermittent theta-burst stimulation"
     },
     {
-      "term": "Transcranial Magnetic Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
-    },
-    {
-      "term": "neural oscillations"
+      "term": "transcranial magnetic stimulation"
     },
     {
       "term": "inferior frontal gyrus"
     },
     {
       "term": "inferior parietal lobule"
+    },
+    {
+      "term": "neural oscillations"
     }
   ],
   "related_identifiers": [
@@ -100,5 +98,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "e6d75d0bfcb71cd8217e0363e4c46c7d30ae028d9bcd1ef21cacda496d860f7d"
+  "source_hash": "ec94eb25133201af36e12dc54935e1a0f18c37b00ca356aa0d7210fb9aacc960"
 }
