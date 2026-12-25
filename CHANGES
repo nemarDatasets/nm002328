@@ -1,3 +1,7 @@
+1.0.6	2026-12-25
+	- Renamed generic task label `task-task` to protocol-grounded `task-itbs` across all 12 subjects, BrainVision headers/markers, `*_scans.tsv`, `*_eeg.json`, and `README`.
+	- Added `TaskDescription` in `*_eeg.json` and a `Task and event labels` section in `README` reconciling the iTBS protocol with the preserved EDF+ annotation markers.
+
 1.0.5	2026-12-21
   - Normalized runtime metadata wording in CHANGES.
 
