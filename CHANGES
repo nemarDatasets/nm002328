@@ -1,3 +1,7 @@
+1.0.7	2026-12-25
+	- Renamed README to README.md, added Source and Ethics sections, and added .gitattributes keeping derivatives/neuralreport annex.largefiles=nothing.
+	- Removed a pipeline environment path from derivatives/neuralreport/summary.json.
+
 1.0.6	2026-12-25
 	- Renamed generic task label `task-task` to protocol-grounded `task-itbs` across all 12 subjects, BrainVision headers/markers, `*_scans.tsv`, `*_eeg.json`, and `README`.
 	- Added `TaskDescription` in `*_eeg.json` and a `Task and event labels` section in `README` reconciling the iTBS protocol with the preserved EDF+ annotation markers.

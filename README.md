@@ -4,9 +4,15 @@
 
 Converted to BIDS from 12 participants (`sub-01` through `sub-12`), with 0 sessions and 12 `task-itbs` EEG recordings totaling 5.3861 hours. Each recording has 50 channels sampled at 256 Hz.
 
-- Source: https://doi.org/10.5281/zenodo.16970320
+## Source
+
+- Source dataset record: https://doi.org/10.5281/zenodo.16970320 (version 1)
+- Converted from upstream version 1 of the Zenodo record.
+
 - License: CC-BY-4.0
-- Ethics: The study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of the Christiana Care Hospital in Delaware on 15 August 2024, IRB protocol number 44058. Informed consent was obtained from all subjects and parents involved in the study. See doi:10.3390/brainsci16020192 and PMC12938565.
+## Ethics
+
+The study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of the Christiana Care Hospital in Delaware on 15 August 2024, IRB protocol number 44058. Informed consent was obtained from all subjects and parents involved in the study. See doi:10.3390/brainsci16020192 and PMC12938565.
 
 ## Task and event labels
 
@@ -21,7 +27,7 @@ Converted to BIDS from 12 participants (`sub-01` through `sub-12`), with 0 sessi
 ├── .nemar/metadata.json
 ├── CHANGES
 ├── LICENSE
-├── README
+├── README.md
 ├── dataset_description.json
 ├── participants.json
 ├── participants.tsv
