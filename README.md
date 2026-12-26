@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm002328-blue)](https://doi.org/10.82901/nemar.nm002328)
+
 # iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD
 
 ## Dataset summary
