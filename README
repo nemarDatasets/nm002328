@@ -2,7 +2,7 @@
 
 ## Dataset summary
 
-Converted to BIDS from 12 participants (`sub-01` through `sub-12`), with 0 sessions and 12 `task-itbs` EEG recordings totaling 5.3861 hours. Each recording has 50 channels sampled at 256 Hz.
+Converted to BIDS from 6 participants (`sub-01` through `sub-06`), with 2 EEG sessions each (`ses-01`, `ses-02`; 12 `task-itbs` EEG recordings total, 5.3861 hours). Each recording has 50 channels sampled at 256 Hz. The source CARS2 file is not included in this deposit.
 
 - Source: https://doi.org/10.5281/zenodo.16970320
 - License: CC-BY-4.0
@@ -35,21 +35,16 @@ Converted to BIDS from 12 participants (`sub-01` through `sub-12`), with 0 sessi
 ├── sub-03/
 ├── sub-04/
 ├── sub-05/
-├── sub-06/
-├── sub-07/
-├── sub-08/
-├── sub-09/
-├── sub-10/
-├── sub-11/
-└── sub-12/
-    ├── sub-XX_scans.tsv
-    └── eeg/
-        ├── sub-XX_task-itbs_channels.tsv
-        ├── sub-XX_task-itbs_eeg.eeg
-        ├── sub-XX_task-itbs_eeg.json
-        ├── sub-XX_task-itbs_eeg.vhdr
-        ├── sub-XX_task-itbs_events.json
-        └── sub-XX_task-itbs_events.tsv
+└── sub-06/
+    ├── ses-01/
+    └── ses-02/
+        └── eeg/
+            ├── sub-XX_ses-YY_task-itbs_channels.tsv
+            ├── sub-XX_ses-YY_task-itbs_eeg.eeg
+            ├── sub-XX_ses-YY_task-itbs_eeg.json
+            ├── sub-XX_ses-YY_task-itbs_eeg.vhdr
+            ├── sub-XX_ses-YY_task-itbs_events.json
+            └── sub-XX_ses-YY_task-itbs_events.tsv
 ```
 
 ## De-identification

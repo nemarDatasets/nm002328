@@ -1,3 +1,8 @@
+1.0.7	2026-12-26
+	- Relabeled the 12 recordings from sub-01..sub-12 into the true 6 participants (sub-01..sub-06) with 2 sessions each (ses-01, ses-02) matching Zenodo 16970320, updating BrainVision header/marker references and participants.tsv.
+	- Removed unsupported Manufacturer "Brain Products" from all *_eeg.json sidecars.
+	- Updated README counts and directory layout, noted that the source CARS2 file is not included, and regenerated derivatives/neuralreport.
+
 1.0.6	2026-12-25
 	- Renamed generic task label `task-task` to protocol-grounded `task-itbs` across all 12 subjects, BrainVision headers/markers, `*_scans.tsv`, `*_eeg.json`, and `README`.
 	- Added `TaskDescription` in `*_eeg.json` and a `Task and event labels` section in `README` reconciling the iTBS protocol with the preserved EDF+ annotation markers.

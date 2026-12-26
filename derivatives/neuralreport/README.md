@@ -6,7 +6,7 @@ Automated signal quality and feasibility summary for `iTBS stimulation of the bi
 - **Modality**: EEG
 - **Tier**: light
 - **NeuralReport Mode**: metadata_timeline_qc
-- **Subjects Analyzed**: 12
+- **Subjects Analyzed**: 6
 - **Recordings Loaded**: 12 / 12
 - **Total Recording Duration**: 5.3861 hours
 - **Sampling Frequencies (Hz)**: 256.0
