@@ -1,27 +1,30 @@
 onset	duration	trial_type	value	sample
-0.0	0.0	Analyzer info - Persyst	2	0
-0.19921875	0.0	Recording Analyzer - DSA	16	51
-0.19921875	0.0	Recording Analyzer - Persyst	17	51
-0.19921875	0.0	Recording Analyzer - XLSpike	19	51
-0.19921875	0.0	Recording Analyzer - XLEvent / ECG	18	51
-0.2421875	0.0	Video Recording ON	21	62
-20.6484375	0.0	Montage:Channel Test Referential	11	5286
-51.48046875	0.0	Gain/Filter Change	6	13179
-52.2890625	0.0	Analyzer Montage Changed - DSA	1	13386
-52.4296875	0.0	Montage:RESEARCH ES	12	13422
-54.80078125	0.0	Montage:BIO CAL [01]	10	14029
-55.0546875	0.0	Analyzer Montage Changed - DSA	1	14094
-58.03125	0.0	Analyzer Montage Changed - DSA	1	14856
-58.078125	0.0	Montage:RESEARCH ES	12	14868
-117.58203125	0.0	start video	43	30101
-147.484375	0.0	Gain/Filter Change	6	37756
-169.98046875	0.0	eo looking at video 	32	43515
-217.68359375	0.0	end of video	30	55727
-483.13671875	0.0	Headbox Disconnecting	7	123683
-483.52734375	0.0	Breakout box disconnected.	3	123783
-999.12109375	0.0	Headbox Reconnected	8	255775
-999.12109375	0.0	Breakout box reconnected.	4	255775
-1013.8046875	0.0	stim	45	259534
-1046.63671875	0.0	XLEvent	22	267939
-1076.63671875	0.0	XLEvent	22	275619
-1096.63671875	0.0	XLEvent	22	280739
+0.19140625	0.0	Recording Analyzer - DSA	16	49
+0.19140625	0.0	Recording Analyzer - Persyst	17	49
+0.19140625	0.0	Recording Analyzer - XLSpike	19	49
+0.19140625	0.0	Recording Analyzer - XLEvent / ECG	18	49
+4.2890625	0.0	Video Recording ON	21	1098
+15.33203125	0.0	Gain/Filter Change	6	3925
+22.08984375	0.0	Montage:Channel Test Referential	11	5655
+83.4765625	0.0	Montage:BIO CAL [01]	10	21370
+87.58203125	0.0	Montage:RESEARCH ES	12	22421
+87.66015625	0.0	Analyzer Montage Changed - DSA	1	22441
+103.453125	0.0	touch head 	54	26484
+125.7578125	0.0	look at video 	35	32194
+183.33984375	0.0	TWITCH	20	46935
+217.09765625	0.0	stop video 	51	55577
+305.61328125	0.0	start stim 	42	78237
+424.796875	0.0	XLEvent	22	108748
+428.859375	0.0	give pt gauze for mouth to bite down on	33	109788
+498.54296875	0.0	stop stim	47	127627
+523.99609375	0.0	start stim 	42	134143
+660.796875	0.0	XLEvent	22	169164
+724.74609375	0.0	stop stim 	48	185535
+735.76171875	0.0	start stim 	42	188355
+821.796875	0.0	XLEvent	22	210380
+935.0703125	0.0	stop stim 	48	239378
+960.87890625	0.0	start stim	41	245985
+1151.55859375	0.0	stop stim 	48	294799
+1272.06640625	0.0	watch video 	58	325649
+1372.4140625	0.0	Custom...	5	351338
+1514.51953125	0.0	sneeze 	39	387717

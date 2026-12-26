@@ -1,6 +1,6 @@
 {
     "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+        "Description": "Onset (in seconds) of the event in the stored sample stream, counted from the first stored sample. Time skipped at the boundary event is not counted.",
         "Units": "s"
     },
     "duration": {
@@ -70,7 +70,9 @@
             "55": "EDF+ annotation event 'touch head electrodes '",
             "56": "EDF+ annotation event 'wake pt '",
             "57": "EDF+ annotation event 'watch video'",
-            "58": "EDF+ annotation event 'watch video '"
+            "58": "EDF+ annotation event 'watch video '",
+            "59": "EDF+ annotation event 'stop watching video '",
+            "60": "Join between the two parts of the discontinuous (EDF+D) source recording; 68.96 s of clock time were not recorded here"
         }
     },
     "trial_type": {
@@ -133,7 +135,9 @@
             "touch head electrodes ": "EDF+ annotation marker 'touch head electrodes ' (normalized event code 55)",
             "wake pt ": "EDF+ annotation marker 'wake pt ' (normalized event code 56)",
             "watch video": "EDF+ annotation marker 'watch video' (normalized event code 57)",
-            "watch video ": "EDF+ annotation marker 'watch video ' (normalized event code 58)"
+            "watch video ": "EDF+ annotation marker 'watch video ' (normalized event code 58)",
+            "stop watching video ": "EDF+ annotation marker 'stop watching video '",
+            "boundary": "Join between the two parts of the discontinuous (EDF+D) source recording; 68.96 s of clock time were not recorded here"
         }
     }
 }

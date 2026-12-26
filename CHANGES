@@ -1,3 +1,9 @@
+1.0.9	2026-12-26
+	- Reordered the sessions of sub-01, sub-02 and sub-06 so that ses-01 is the earlier recording, using the dates in the source EDF headers. The order given in 1.0.8 followed file names.
+	- Corrected event onsets after the pause in sub-01_ses-01 and sub-02_ses-01 (discontinuous EDF+ sources), restored 4 events of sub-02_ses-01 that had been dropped, and added boundary events.
+	- Corrected channel types and channel counts, set undocumented filter cutoffs to n/a, and corrected the units and scaling of OSAT (%) and PR (bpm).
+	- Added the participant age range, the session definition and recording details to the README, and regenerated derivatives/neuralreport.
+
 1.0.8	2026-12-26
 	- Clarified in README.md that ses-01 and ses-02 correspond to the two EEG sessions per participant in the order listed on Zenodo 16970320 and noted that individual participant ages are listed as n/a in participants.tsv.
 
