@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
-  "description": "EEG recordings from six adolescents with autism spectrum disorder, collected across two sessions each during an intermittent theta-burst stimulation (iTBS) protocol targeting the bilateral inferior frontal gyrus and inferior parietal lobule. The dataset contains 12 continuous 50-channel recordings sampled at 256 Hz, with annotations marking stimulation and video/eye-state events. It supports analysis of oscillatory changes associated with iTBS in ASD.",
-  "methods_description": "Continuous EEG was recorded at 256 Hz on 50 channels (scalp and ear EEG plus eye, muscle, ECG, respiration, oximetry and DC inputs) using standard 10-20 placement, with impedances below 5 kOhm. EEG was acquired during the first and last active iTBS stimulation sessions. Source EDF+ files were converted to BIDS without filtering or re-referencing.",
+  "description": "EEG recordings from six adolescents with autism spectrum disorder (ages 13-18), each recorded in two sessions during an intermittent theta-burst stimulation (iTBS) protocol targeting the bilateral inferior frontal gyrus and inferior parietal lobule. The dataset contains 12 continuous 50-channel recordings sampled at 256 Hz, totaling about 5.4 hours. Stimulation, video and eye-state annotations are provided as events. It was converted to BIDS from a Zenodo record.",
+  "methods_description": "EEG was recorded using standard 10-20 electrode placement with impedances below 5 kOhm during the first and last active iTBS sessions. Source EDF+ files hold 50 channels (scalp and ear EEG plus eye, muscle, ECG, respiration, oximetry and DC inputs) sampled at 256 Hz. The paper reports 1 Hz high-pass and 70 Hz low-pass filters. No filtering or re-referencing was applied in the BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -47,13 +47,18 @@
       "term": "intermittent theta-burst stimulation"
     },
     {
-      "term": "transcranial magnetic stimulation"
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
     },
     {
-      "term": "neural oscillations"
+      "term": "inferior frontal gyrus"
     },
     {
-      "term": "adolescents"
+      "term": "inferior parietal lobule"
+    },
+    {
+      "term": "oscillatory activity"
     }
   ],
   "related_identifiers": [
@@ -84,7 +89,7 @@
     "eeg"
   ],
   "sizes": [
-    "947 MB (62 files)"
+    "947 MB (25 files)"
   ],
   "formats": [
     ".eeg",
@@ -96,5 +101,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "23d86072a7de68006819f7bba6be7196ac1580f61a037389d11dae8fe1259d8d"
+  "source_hash": "d1e531c359a66265a0fd2372c557bd431b8daa85b3d31c2d0bc1d65a3cddbcb2"
 }
