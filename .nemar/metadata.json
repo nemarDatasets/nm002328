@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "iTBS stimulation of the bilateral IFG/IPL alters the oscillatory pattern in ASD",
-  "description": "EEG recordings from 12 participants with autism spectrum disorder (ASD) acquired during intermittent theta-burst stimulation (iTBS) targeting the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL). The dataset contains continuous 50-channel EEG sampled at 256 Hz, totaling about 5.4 hours, with annotations marking stimulation and video-viewing periods. It supports investigation of how iTBS alters oscillatory patterns in ASD.",
-  "methods_description": "Continuous 50-channel EEG was recorded at 256 Hz during an iTBS protocol over bilateral IFG/IPL. Original EDF+ annotations, including stimulation start and stop markers and video or eyes-open and eyes-closed cues, were preserved in the BIDS events files.",
+  "description": "EEG recordings from 6 participants with autism spectrum disorder (ASD), each with two sessions, acquired during intermittent theta-burst stimulation (iTBS) targeting the bilateral inferior frontal gyrus (IFG) and inferior parietal lobule (IPL). The dataset contains 12 continuous 50-channel recordings sampled at 256 Hz, totaling about 5.4 hours. It includes annotations of stimulation and video-viewing events, and supports study of how iTBS alters oscillatory patterns in ASD.",
+  "methods_description": "Continuous 50-channel EEG was recorded at 256 Hz across two sessions per participant during an iTBS protocol over bilateral IFG/IPL. Original EDF+ annotations were preserved as BIDS events, including stimulation markers and video/eye-state cues.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -52,13 +52,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
     },
     {
+      "term": "neural oscillations"
+    },
+    {
       "term": "inferior frontal gyrus"
     },
     {
       "term": "inferior parietal lobule"
-    },
-    {
-      "term": "neural oscillations"
     }
   ],
   "related_identifiers": [
@@ -101,5 +101,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "09457964b7cfefa2d48580ab1d600a1ece05e273f91a5a375460f393d9efd7b4"
+  "source_hash": "62490c7dbd27e091a9a653e9e5c18b903fc0cce64bac350894433eaf22f8da52"
 }
