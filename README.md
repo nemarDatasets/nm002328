@@ -32,6 +32,7 @@ The study was conducted in accordance with the Declaration of Helsinki and appro
 
 ## Recording details
 
+- The source record calls its contents "processed EEG data" and describes artifact rejection and filtering for the power spectra computed from them. The deposited EDF+ files are full-length recordings with all 50 inputs and the acquisition annotations, and their headers document no filtering, re-referencing or artifact removal. `DatasetType` is therefore `raw`.
 - The paper reports the standard 10-20 electrode placement, impedances below 5 kilo-ohm, and 1 Hz high-pass and 70 Hz low-pass filters. The filter fields in the source EDF headers are empty, so the channel tables give the cutoffs as `n/a`. No filtering or re-referencing was applied in the conversion.
 - The paper describes 21-channel EEG. The source files hold 50 channels: scalp and ear EEG plus eye, muscle, ECG, respiration, oximetry and DC inputs. Types in `*_channels.tsv` were assigned from the channel names; an auxiliary input being listed does not mean a sensor was connected.
 - Channels 29 and 31 are named `F5` and `F6` in some source files and `T1` and `T2` in others. The names are kept as found.
