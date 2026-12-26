@@ -2,7 +2,7 @@
 
 ## Dataset summary
 
-Converted to BIDS from 6 participants (`sub-01` through `sub-06`), with 2 EEG sessions each (`ses-01`, `ses-02`; 12 `task-itbs` EEG recordings total, 5.3861 hours). Each recording has 50 channels sampled at 256 Hz. The source CARS2 file is not included in this deposit.
+Converted to BIDS from 6 participants (`sub-01` through `sub-06`), with 2 EEG sessions each (`ses-01`, `ses-02`; 12 `task-itbs` EEG recordings total, 5.3861 hours). `ses-01` and `ses-02` correspond to the two EEG sessions per participant in the order listed on the Zenodo `16970320` source deposit. Each recording has 50 channels sampled at 256 Hz. Individual participant ages are listed as `n/a` in `participants.tsv`. The source CARS2 file is not included in this deposit.
 
 ## Source
 
